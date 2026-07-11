@@ -15,7 +15,7 @@ Latest DMG:
 - Save the selected shortcut between launches
 - Start automatically at login
 - 30-day free trial
-- Firebase activation with a Brainok License Code
+- Activation with a Brainok License Code
 
 ## Install
 
@@ -64,6 +64,14 @@ Example:
 BRAINOK-PRO-ABCD-EFGH
 ```
 
+## Author
+
+Made by Hyo Suk Nam
+
+Email: [brainok777@gmail.com](mailto:brainok777@gmail.com)
+
+Website: [https://store.brainok.net](https://store.brainok.net)
+
 ## Version
 
 Latest release: `v2.02`
@@ -77,5 +85,5 @@ Mac-All-Hide.dmg
 SHA-256:
 
 ```text
-0606bb7aeaa6e576d2652154ba6c510cc01f4e7cf9055734a98f296005d901f1
+4564bace08e342152bd72c0680ca42fbdb50e47177ac51dad8eb58cb5a6fe705
 ```

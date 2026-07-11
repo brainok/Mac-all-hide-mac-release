@@ -15,7 +15,7 @@ Mac All Hide는 전역 단축키 한 번으로 현재 보이는 일반 macOS 앱
 - 선택한 단축키 유지
 - 로그인 시 자동 실행 설정
 - 30일 무료 체험
-- Brainok License Code를 통한 Firebase 인증
+- Brainok License Code 인증
 
 ## 설치
 
@@ -64,6 +64,14 @@ Mac All Hide는 앱 숨기기와 복원을 안정적으로 처리하기 위해 m
 BRAINOK-PRO-ABCD-EFGH
 ```
 
+## 제작자
+
+Made by Hyo Suk Nam
+
+Email: [brainok777@gmail.com](mailto:brainok777@gmail.com)
+
+Website: [https://store.brainok.net](https://store.brainok.net)
+
 ## 버전
 
 최신 릴리스: `v2.02`
@@ -77,5 +85,5 @@ Mac-All-Hide.dmg
 SHA-256:
 
 ```text
-0606bb7aeaa6e576d2652154ba6c510cc01f4e7cf9055734a98f296005d901f1
+4564bace08e342152bd72c0680ca42fbdb50e47177ac51dad8eb58cb5a6fe705
 ```
