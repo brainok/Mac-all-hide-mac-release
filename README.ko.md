@@ -74,7 +74,7 @@ Website: [https://store.brainok.net](https://store.brainok.net)
 
 ## 버전
 
-최신 릴리스: `v2.02`
+최신 릴리스: `v2.03`
 
 DMG 파일명:
 
@@ -85,5 +85,5 @@ Mac-All-Hide.dmg
 SHA-256:
 
 ```text
-4564bace08e342152bd72c0680ca42fbdb50e47177ac51dad8eb58cb5a6fe705
+87fbe04edd4d97a21584298a660cfbba9a871d5440a94a15b89f4705fb6fbaec
 ```
